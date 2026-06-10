@@ -80,7 +80,7 @@ export const MOCK_INGREDIENTS: Ingredient[] = [
     origin: 'Western Region',
     benefits: 'Antioxidants, natural energy',
     image:
-      'https://images.unsplash.com/photo-1614944923957-365b23c59441?w=800&q=80',
+      'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&q=80',
   },
 ]
 

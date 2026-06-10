@@ -4,8 +4,8 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  base: command === 'build' ? '/rebowltion/' : '/',
   cacheDir: join(tmpdir(), 'rebowltion-vite-cache'),
   plugins: [react()],
-  base: '/rebowltion/',
-})
+}))

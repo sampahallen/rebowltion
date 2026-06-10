@@ -16,6 +16,10 @@ import { Home } from './pages/Home'
 import { Ingredients } from './pages/Ingredients'
 import { Locations } from './pages/Locations'
 
+const routerBasename = import.meta.env.PROD
+  ? import.meta.env.BASE_URL.replace(/\/$/, '')
+  : undefined
+
 function ScrollToTop() {
   const { pathname } = useLocation()
 
@@ -40,7 +44,7 @@ function SiteLayout() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={routerBasename}>
       <ScrollToTop />
       <Routes>
         <Route element={<SiteLayout />}>
