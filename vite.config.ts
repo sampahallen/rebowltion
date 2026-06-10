@@ -7,5 +7,5 @@ import { join } from 'node:path'
 export default defineConfig({
   cacheDir: join(tmpdir(), 'rebowltion-vite-cache'),
   plugins: [react()],
-  base: '//'
+  base: '/rebowltion/',
 })
